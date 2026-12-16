@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -661,7 +660,7 @@
       padding: 18px 24px 22px;
       border-top: 1px solid var(--border-light);
       background: var(--bg-cream);
-      max-height: 62vh;
+      max-height: 66vh;
       overflow-y: auto;
     }
 
@@ -725,7 +724,7 @@
       background: #fff;
     }
 
-    /* Delivery Address + Map Verification */
+    /* Structured Nigerian Delivery Address Fields */
     .delivery-address-section {
       margin-top: 10px;
       padding-top: 10px;
@@ -737,85 +736,51 @@
       display: block;
     }
 
-    .address-input-row {
-      display: flex;
-      gap: 6px;
-      margin-bottom: 8px;
+    .field-label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      margin-bottom: 4px;
     }
 
-    .address-input {
-      flex: 1;
+    .address-field {
+      width: 100%;
       padding: 9px 11px;
       border: 1px solid var(--border-light);
       border-radius: 8px;
       font-family: inherit;
       font-size: 0.84rem;
       background: #fff;
+      color: var(--text-dark);
       outline: none;
+      margin-bottom: 9px;
     }
 
-    .address-input:focus {
+    .address-field:focus {
       border-color: var(--text-dark);
     }
 
-    .verify-map-btn {
-      background: var(--text-dark);
-      color: #fff;
-      border: none;
-      border-radius: 8px;
-      padding: 0 12px;
-      font-family: inherit;
-      font-size: 0.78rem;
-      font-weight: 600;
-      cursor: pointer;
-      white-space: nowrap;
-    }
-
-    .verify-map-btn:hover {
-      background: #292524;
-    }
-
-    .map-status {
+    .coined-address-box {
       font-size: 0.78rem;
       line-height: 1.4;
       padding: 8px 10px;
       border-radius: 8px;
-      margin-bottom: 8px;
       display: none;
     }
 
-    .map-status.valid {
+    .coined-address-box.ready {
       display: block;
       background: #dcfce7;
       color: #166534;
       border: 1px solid #86efac;
     }
 
-    .map-status.invalid {
-      display: block;
-      background: #fee2e2;
-      color: #991b1b;
-      border: 1px solid #fca5a5;
-    }
-
-    .map-status.loading {
+    .coined-address-box.incomplete {
       display: block;
       background: #fef3c7;
       color: #92400e;
       border: 1px solid #fcd34d;
-    }
-
-    .map-preview-frame {
-      width: 100%;
-      height: 130px;
-      border: 1px solid var(--border-light);
-      border-radius: 8px;
-      display: none;
-      margin-bottom: 4px;
-    }
-
-    .map-preview-frame.visible {
-      display: block;
     }
 
     .pickup-note-box {
@@ -1070,8 +1035,8 @@
           <p>Carefully selected outfits, statement jewelry pieces, and footwear to complete your look from head to toe.</p>
         </div>
         <div class="info-item">
-          <h3>Pickup or Verified Delivery</h3>
-          <p>Choose convenient store pickup or verify your delivery address on the map for smooth doorstep dispatch.</p>
+          <h3>Pickup or Nationwide Delivery</h3>
+          <p>Choose convenient store pickup or enter your State, City, and Street address for smooth dispatch anywhere in Nigeria.</p>
         </div>
         <div class="info-item">
           <h3>Direct WhatsApp Checkout</h3>
@@ -1162,25 +1127,67 @@
           Store pickup selected. We will share the exact pickup address on WhatsApp once your order is confirmed.
         </div>
 
-        <!-- Delivery Address & Google Map Verification -->
+        <!-- Structured Nigerian Delivery Address (State Dropdown + City + Street) -->
         <div class="delivery-address-section" id="deliveryAddressSection">
-          <div class="address-input-row">
-            <input
-              type="text"
-              id="deliveryAddressInput"
-              class="address-input"
-              placeholder="Enter street, area, city (e.g., GRA Phase 2, Port Harcourt)"
-            />
-            <button type="button" class="verify-map-btn" id="verifyAddressBtn">Verify Map</button>
-          </div>
-          <div class="map-status" id="mapStatusBox"></div>
-          <iframe
-            id="mapPreviewFrame"
-            class="map-preview-frame"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-            title="Delivery location map preview"
-          ></iframe>
+          <label class="field-label" for="deliveryStateSelect">State *</label>
+          <select id="deliveryStateSelect" class="address-field">
+            <option value="">-- Select State --</option>
+            <option value="Abia">Abia</option>
+            <option value="Adamawa">Adamawa</option>
+            <option value="Akwa Ibom">Akwa Ibom</option>
+            <option value="Anambra">Anambra</option>
+            <option value="Bauchi">Bauchi</option>
+            <option value="Bayelsa">Bayelsa</option>
+            <option value="Benue">Benue</option>
+            <option value="Borno">Borno</option>
+            <option value="Cross River">Cross River</option>
+            <option value="Delta">Delta</option>
+            <option value="Ebonyi">Ebonyi</option>
+            <option value="Edo">Edo</option>
+            <option value="Ekiti">Ekiti</option>
+            <option value="Enugu">Enugu</option>
+            <option value="FCT - Abuja">FCT - Abuja</option>
+            <option value="Gombe">Gombe</option>
+            <option value="Imo">Imo</option>
+            <option value="Jigawa">Jigawa</option>
+            <option value="Kaduna">Kaduna</option>
+            <option value="Kano">Kano</option>
+            <option value="Katsina">Katsina</option>
+            <option value="Kebbi">Kebbi</option>
+            <option value="Kogi">Kogi</option>
+            <option value="Kwara">Kwara</option>
+            <option value="Lagos">Lagos</option>
+            <option value="Nasarawa">Nasarawa</option>
+            <option value="Niger">Niger</option>
+            <option value="Ogun">Ogun</option>
+            <option value="Ondo">Ondo</option>
+            <option value="Osun">Osun</option>
+            <option value="Oyo">Oyo</option>
+            <option value="Plateau">Plateau</option>
+            <option value="Rivers">Rivers</option>
+            <option value="Sokoto">Sokoto</option>
+            <option value="Taraba">Taraba</option>
+            <option value="Yobe">Yobe</option>
+            <option value="Zamfara">Zamfara</option>
+          </select>
+
+          <label class="field-label" for="deliveryCityInput">City / Area *</label>
+          <input
+            type="text"
+            id="deliveryCityInput"
+            class="address-field"
+            placeholder="e.g., Wuse 2, Lekki Phase 1, GRA Phase 2"
+          />
+
+          <label class="field-label" for="deliveryStreetInput">Street Address &amp; Closest Landmark *</label>
+          <input
+            type="text"
+            id="deliveryStreetInput"
+            class="address-field"
+            placeholder="e.g., No. 14 Adetokunbo Ademola Crescent, near Banex"
+          />
+
+          <div class="coined-address-box" id="coinedAddressBox"></div>
         </div>
       </div>
 
@@ -1206,6 +1213,7 @@
       displayPhone: "+234 810 964 2440"
     };
 
+    // Tip: To use real photos, put them inside Downloads/mummy-store/images/ and set image: "images/your-photo.jpg"
     const PRODUCTS = [
       {
         id: 1,
@@ -1277,9 +1285,8 @@
     let currentCategory = "All";
     let searchQuery = "";
 
-    // Delivery Verification State
+    // Delivery State
     let selectedFulfillment = "Pickup from Store";
-    let verifiedAddressData = null; // { displayName, googleMapsUrl }
 
     // Set Live Date & Store Branding
     const todayFormatted = new Date().toLocaleDateString("en-NG", {
@@ -1437,13 +1444,43 @@
       saveCart();
     };
 
+    // Build Coined Nigerian Address from State, City, and Street
+    function getCoinedDeliveryAddress() {
+      const state = document.getElementById("deliveryStateSelect").value.trim();
+      const city = document.getElementById("deliveryCityInput").value.trim();
+      const street = document.getElementById("deliveryStreetInput").value.trim();
+
+      if (!state || !city || !street) {
+        return null;
+      }
+      const stateFormatted = state === "FCT - Abuja" ? state : `${state} State`;
+      return `${street}, ${city}, ${stateFormatted}, Nigeria`;
+    }
+
+    function refreshCoinedAddressPreview() {
+      const previewBox = document.getElementById("coinedAddressBox");
+      if (selectedFulfillment !== "Delivery") {
+        previewBox.className = "coined-address-box";
+        return;
+      }
+
+      const coined = getCoinedDeliveryAddress();
+      if (coined) {
+        previewBox.className = "coined-address-box ready";
+        previewBox.innerHTML = `<strong>Delivery Address:</strong> ${coined}`;
+      } else {
+        previewBox.className = "coined-address-box incomplete";
+        previewBox.textContent = "Select your State and fill in both City/Area and Street Address to continue.";
+      }
+    }
+
     function updateCheckoutButtonState() {
       const checkoutBtn = document.getElementById("whatsappCheckoutBtn");
       if (cart.length === 0) {
         checkoutBtn.disabled = true;
         return;
       }
-      if (selectedFulfillment === "Delivery" && !verifiedAddressData) {
+      if (selectedFulfillment === "Delivery" && !getCoinedDeliveryAddress()) {
         checkoutBtn.disabled = true;
         return;
       }
@@ -1500,6 +1537,7 @@
           pickupLabel.classList.remove("selected");
           deliverySection.classList.add("visible");
           pickupInfoBox.style.display = "none";
+          refreshCoinedAddressPreview();
         } else {
           pickupLabel.classList.add("selected");
           deliveryLabel.classList.remove("selected");
@@ -1510,72 +1548,13 @@
       });
     });
 
-    // Reset verification if user edits address text after verifying
-    document.getElementById("deliveryAddressInput").addEventListener("input", () => {
-      verifiedAddressData = null;
-      document.getElementById("mapStatusBox").className = "map-status";
-      document.getElementById("mapPreviewFrame").classList.remove("visible");
-      updateCheckoutButtonState();
-    });
-
-    // Verify Location Exists & Show Map Preview + Google Maps Pin
-    document.getElementById("verifyAddressBtn").addEventListener("click", async () => {
-      const rawAddress = document.getElementById("deliveryAddressInput").value.trim();
-      const statusBox = document.getElementById("mapStatusBox");
-      const mapFrame = document.getElementById("mapPreviewFrame");
-
-      if (rawAddress.length < 4) {
-        statusBox.className = "map-status invalid";
-        statusBox.textContent = "Please enter a valid street, landmark, or city address first.";
-        mapFrame.classList.remove("visible");
-        verifiedAddressData = null;
+    // Live listeners on State, City, and Street fields
+    ["deliveryStateSelect", "deliveryCityInput", "deliveryStreetInput"].forEach((fieldId) => {
+      const eventType = fieldId === "deliveryStateSelect" ? "change" : "input";
+      document.getElementById(fieldId).addEventListener(eventType, () => {
+        refreshCoinedAddressPreview();
         updateCheckoutButtonState();
-        return;
-      }
-
-      statusBox.className = "map-status loading";
-      statusBox.textContent = "Checking address location on map...";
-      mapFrame.classList.remove("visible");
-
-      try {
-        const query = encodeURIComponent(`${rawAddress}, Nigeria`);
-        const res = await fetch(`https://nominatim.openstreetmap.org/search?format=json&limit=1&q=${query}`);
-        const results = await res.json();
-
-        if (!results || results.length === 0) {
-          statusBox.className = "map-status invalid";
-          statusBox.textContent = "Location not found. Try adding your city or nearest popular landmark (e.g., 'Rumuola, Port Harcourt').";
-          verifiedAddressData = null;
-          updateCheckoutButtonState();
-          return;
-        }
-
-        const place = results[0];
-        const lat = parseFloat(place.lat);
-        const lon = parseFloat(place.lon);
-        const confirmedAddress = place.display_name;
-        const googleMapsLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(confirmedAddress)}`;
-
-        verifiedAddressData = {
-          userInput: rawAddress,
-          confirmedAddress: confirmedAddress,
-          googleMapsLink: googleMapsLink
-        };
-
-        statusBox.className = "map-status valid";
-        statusBox.innerHTML = `<strong>Location Confirmed:</strong> ${confirmedAddress}`;
-
-        // Show embedded Google Maps preview of the verified address
-        mapFrame.src = `https://maps.google.com/maps?q=${lat},${lon}&z=15&output=embed`;
-        mapFrame.classList.add("visible");
-
-        updateCheckoutButtonState();
-      } catch (err) {
-        statusBox.className = "map-status invalid";
-        statusBox.textContent = "Unable to verify map right now. Please check your internet connection and try again.";
-        verifiedAddressData = null;
-        updateCheckoutButtonState();
-      }
+      });
     });
 
     // Category Filter Events
@@ -1611,12 +1590,13 @@
     document.getElementById("closeCartBtn").addEventListener("click", closeCart);
     cartOverlay.addEventListener("click", closeCart);
 
-    // WhatsApp Checkout with Fulfillment Option & Verified Google Maps Address
+    // WhatsApp Checkout with Fulfillment Option & Coined Nigerian Delivery Address
     document.getElementById("whatsappCheckoutBtn").addEventListener("click", () => {
       if (cart.length === 0) return;
 
-      if (selectedFulfillment === "Delivery" && !verifiedAddressData) {
-        showToast("Please verify your delivery address on the map first.");
+      const coinedAddress = getCoinedDeliveryAddress();
+      if (selectedFulfillment === "Delivery" && !coinedAddress) {
+        showToast("Please select your State and enter your City and Street address.");
         return;
       }
 
@@ -1628,9 +1608,10 @@
       });
 
       message += `\n*Order Option:* ${selectedFulfillment}`;
-      if (selectedFulfillment === "Delivery" && verifiedAddressData) {
-        message += `\n*Delivery Address:* ${verifiedAddressData.userInput} (${verifiedAddressData.confirmedAddress})`;
-        message += `\n*Google Maps Pin:* ${verifiedAddressData.googleMapsLink}`;
+      if (selectedFulfillment === "Delivery" && coinedAddress) {
+        const mapsSearchLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(coinedAddress)}`;
+        message += `\n*Delivery Address:* ${coinedAddress}`;
+        message += `\n*Google Maps Link:* ${mapsSearchLink}`;
       }
 
       if (note) {
