@@ -1386,7 +1386,12 @@
 
   </div>
 
-
+<!-- Hidden Netlify Form for Chatbot Feedback -->
+  <form name="chatbot-feedback" data-netlify="true" netlify-honeypot="bot-field" hidden>
+    <input type="text" name="rating" />
+    <textarea name="comment"></textarea>
+    <input type="text" name="timestamp" />
+  </form>
 
   <!-- Product Quick-View Modal -->
   <div class="modal-overlay" id="productModalOverlay">
@@ -2055,19 +2060,32 @@ Keep replies concise (2-3 sentences max), warm, plain text without markdown aste
     }
 
     function saveChatFeedback(rating, comment = "") {
+      const timestamp = new Date().toISOString();
+
       try {
         const existing = JSON.parse(localStorage.getItem("gipsy_gem_chat_feedback") || "[]");
-        existing.push({
-          rating,
-          comment,
-          timestamp: new Date().toISOString()
-        });
+        existing.push({ rating, comment, timestamp });
         localStorage.setItem("gipsy_gem_chat_feedback", JSON.stringify(existing));
       } catch (e) {
         // Ignore storage quota errors
       }
-    }
 
+      // Send to Netlify Forms (only works when hosted on Netlify)
+      const formData = new URLSearchParams({
+        "form-name": "chatbot-feedback",
+        rating,
+        comment,
+        timestamp
+      });
+
+      fetch("/", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: formData.toString()
+      }).catch(() => {
+        // Fail silently so the user still sees the Thank You message
+      });
+    }
     closeChatbotBtn.addEventListener("click", () => {
       // If feedback is already showing, clicking X again closes immediately
       if (chatbotFeedback.classList.contains("active")) {
