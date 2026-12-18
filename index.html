@@ -1403,7 +1403,8 @@
           <span class="hero-tag" id="modalCategory">Category</span>
           <h2 id="modalTitle" style="font-size: 1.9rem; margin-bottom: 8px;">Product Name</h2>
           <p id="modalDesc" style="color: var(--text-muted); font-size: 0.94rem; margin-bottom: 14px;"></p>
-          <p class="price-inquiry" style="font-size: 0.95rem;">DM for Price &amp; Available Sizes</p>
+         <p class="price-inquiry" id="modalPrice" style="font-size: 0.95rem;">DM for Price &amp; Available Sizes</p>
+
         </div>
         <button class="btn-primary" id="modalAddBtn" style="border: none; cursor: pointer; width: 100%;">
           + Add to Shopping Bag
@@ -1537,7 +1538,7 @@
   {
     id: 1,
     name: "Beige Two-Piece Tracksuit",
-    category: "clothes",
+    category: "Clothes",
     price: 65000,
     image: "images/clothes/beige_two_peice_tracksuit_65k.jpeg",
     description: "Comfortable wide-leg two-piece tracksuit with black and white side stripes. Easy to wear out or for travel."
@@ -1545,7 +1546,7 @@
   {
     id: 2,
     name: "Black Jacket & Shorts Set",
-    category: "clothes",
+    category: "Clothes",
     price: null, // Confirm on WhatsApp
     image: "images/clothes/black_suit_set.jpeg",
     description: "Structured black two-piece jacket and shorts set with silver ring details. Clean fit for outings and events."
@@ -1553,7 +1554,7 @@
   {
     id: 3,
     name: "White Jacket & Brown Shorts Set",
-    category: "clothes",
+    category: "Clothes",
     price: 100000,
     image: "images/clothes/brown_trouser_set_100k.jpeg",
     description: "White jacket paired with brown wide-leg shorts, both finished with silver ring details. Sharp two-piece look."
@@ -1561,7 +1562,7 @@
   {
     id: 4,
     name: "Dark Wash Patch Denim Shorts",
-    category: "clothes",
+    category: "Clothes",
     price: 35000,
     image: "images/clothes/bumshorts_35k.jpeg",
     description: "Washed dark denim shorts with frayed hems, front patches, and side lace-up detailing for a fitted look."
@@ -1569,7 +1570,7 @@
   {
     id: 5,
     name: "Light Blue Patch Denim Shorts",
-    category: "clothes",
+    category: "Clothes",
     price: 35000,
     image: "images/clothes/bumshorts_light_blue_35k.jpeg",
     description: "Light-wash denim shorts with frayed hems, front patches, and adjustable side lacing."
@@ -1577,7 +1578,7 @@
   {
     id: 6,
     name: "Neon Green Crush Two-Piece Set",
-    category: "clothes",
+    category: "Clothes",
     price: 50000,
     image: "images/clothes/crush_two_piece_set_50k.jpeg",
     description: "Bright neon green mesh top paired with black cropped cargo-style pants with denim pocket details. Bold casual look for outings."
@@ -1585,7 +1586,7 @@
   {
     id: 7,
     name: "Dark Blue Long Denim Skirt",
-    category: "clothes",
+    category: "Clothes",
     price: 45000,
     image: "images/clothes/dark_blue_skirt_45k.jpeg",
     description: "Flowing dark blue denim maxi skirt with a drawstring waist, sparkling embellished panels, and a frayed hem."
@@ -1593,7 +1594,7 @@
   {
     id: 8,
     name: "Green Beaded Midi Dress",
-    category: "clothes",
+    category: "Clothes",
     price: 55000,
     image: "images/clothes/green_dress_55k.jpeg",
     description: "Deep green short-sleeve midi dress with gold and amber beaded floral detailing and a zigzag hem. Great for parties and events."
@@ -1601,7 +1602,7 @@
   {
     id: 9,
     name: "Off-Shoulder Long Denim Dress",
-    category: "clothes",
+    category: "Clothes",
     price: 50000,
     image: "images/clothes/jean_style_dress_50k.jpeg",
     description: "Fitted blue denim dress with an off-shoulder neckline, cinched waist, and front slit. Easy to dress up with heels."
@@ -1609,7 +1610,7 @@
   {
     id: 10,
     name: "Wide-Leg Belted Denim Jorts",
-    category: "clothes",
+    category: "Clothes",
     price: 30000,
     image: "images/clothes/jorts_30k.jpeg",
     description: "Dark blue wide-leg denim culotte shorts with a side flap pocket and a long attached belt strap."
@@ -1617,7 +1618,7 @@
   {
     id: 11,
     name: "Black & White Satin Jumpsuit",
-    category: "clothes",
+    category: "Clothes",
     price: null, // Confirm on WhatsApp
     image: "images/clothes/jumpsuit_black_white.jpeg",
     description: "Wide-leg satin jumpsuit with a V-neckline and gold chain straps. Available in black and white for dinners and events."
@@ -1625,7 +1626,7 @@
   {
     id: 12,
     name: "Light Blue Long Denim Skirt",
-    category: "clothes",
+    category: "Clothes",
     price: 45000,
     image: "images/clothes/light_blue_skirt_45k.jpeg",
     description: "Flowing light blue denim maxi skirt with a drawstring waist, sparkling embellished panels, and a frayed hem."
@@ -1633,7 +1634,7 @@
   {
     id: 13,
     name: "Washed Pink Long Denim Skirt",
-    category: "clothes",
+    category: "Clothes",
     price: 40000,
     image: "images/clothes/pink_skirt_2_40k.jpeg",
     description: "Casual washed pink denim maxi skirt with a white drawstring waist and light frayed hem."
@@ -1641,7 +1642,7 @@
   {
     id: 14,
     name: "Bright Pink Long Denim Skirt",
-    category: "clothes",
+    category: "Clothes",
     price: 45000,
     image: "images/clothes/pink_skirt_45k.jpeg",
     description: "Flowing bright pink maxi skirt with a drawstring waist, sparkling embellished panels, and a frayed hem."
@@ -1649,7 +1650,7 @@
   {
     id: 15,
     name: "Pink Striped Denim Shirt with Tie",
-    category: "clothes",
+    category: "Clothes",
     price: 45000,
     image: "images/clothes/pink_striped_denim_shirt_with_tie_45k.jpeg",
     description: "Short-sleeve pink striped button-down shirt with a light blue denim top panel, pink lettering, and an attached denim tie."
@@ -1657,7 +1658,7 @@
   {
     id: 16,
     name: "Burgundy Beaded Midi Dress",
-    category: "clothes",
+    category: "Clothes",
     price: 55000,
     image: "images/clothes/red_dress_55k.jpeg",
     description: "Fitted burgundy short-sleeve midi dress with gold beaded floral detailing and a zigzag hem. Great for parties and events."
@@ -1665,7 +1666,7 @@
   {
     id: 17,
     name: "Black & Yellow Stories Two-Piece Set",
-    category: "clothes",
+    category: "Clothes",
     price: 50000,
     image: "images/clothes/stories_two_piece_set_2_50k.jpeg",
     description: "Black mesh short-sleeve top with lace hem and yellow 'Stories' print, paired with matching cargo pants featuring lace panels."
@@ -1673,7 +1674,7 @@
   {
     id: 18,
     name: "Black & Pink Stories Two-Piece Set",
-    category: "clothes",
+    category: "Clothes",
     price: 50000,
     image: "images/clothes/stories_two_piece_set_50k.jpeg",
     description: "Black mesh short-sleeve top with lace hem and pink 'Stories' print, paired with matching cargo pants featuring lace panels."
@@ -1681,15 +1682,15 @@
   {
     id: 19,
     name: "Black Ruffle Hem Shirt Dress",
-    category: "clothes",
+    category: "Clothes",
     price: 40000,
-    image: "images/clothes/sweet_love_dress_40k.jpg",
+    image: "images/clothes/sweet_love_dress_40k.jpeg",
     description: "Button-down black shirt dress with strawberry patches, 'Sweet Love' embroidery, and layered tulle ruffle sleeves and hem."
   },
   {
     id: 20,
     name: "Wide-Leg Panelled Jeans",
-    category: "clothes",
+    category: "Clothes",
     price: 40000,
     image: "images/clothes/trumpet_jeans_2_40k.jpeg",
     description: "Dark blue high-waist jeans with diagonal front seam panels and a wide-leg flare cut."
@@ -1697,7 +1698,7 @@
   {
     id: 21,
     name: "Two-Tone Wide-Leg Jeans",
-    category: "clothes",
+    category: "Clothes",
     price: 40000,
     image: "images/clothes/urban_jeans_40k.jpeg",
     description: "High-waist light and medium blue denim jeans with layered front panels and a wide-leg fit."
@@ -1705,7 +1706,7 @@
   {
     id: 22,
     name: "White Jacket & Yellow Shorts Set",
-    category: "clothes",
+    category: "Clothes",
     price: 100000,
     image: "images/clothes/yellow_trouser_set_100k.jpeg",
     description: "White jacket paired with bright yellow wide-leg shorts, both finished with silver ring details. Sharp two-piece look."
@@ -1713,7 +1714,7 @@
   {
     id: 23,
     name: "Dark Blue Wide-Leg Pleated Jeans",
-    category: "clothes",
+    category: "Clothes",
     price: 40000,
     image: "images/clothes/trumpet_jeans_40k.jpeg",
     description: "Dark blue high-waist jeans with side pleat panels and an extra-wide flare fit."
@@ -1723,7 +1724,7 @@
   {
     id: 24,
     name: "Gold Pendant & Earrings Set",
-    category: "jewelry",
+    category: "Jewelry",
     price: null, // Confirm on WhatsApp
     image: "images/jewelry/block_pendant_set.jpeg",
     description: "Brushed gold necklace with matching drop earrings. Clean, bold look for outings and traditional wear."
@@ -1731,7 +1732,7 @@
   {
     id: 25,
     name: "Gold 'BOSS' Pendant",
-    category: "jewelry",
+    category: "Jewelry",
     price: 20000,
     image: "images/jewelry/boss_pendant_20k.jpeg",
     description: "Bold gold-tone 'BOSS' letter pendant designed to stand out on a thick chain."
@@ -1739,7 +1740,7 @@
   {
     id: 26,
     name: "Gold Medusa Round Pendant",
-    category: "jewelry",
+    category: "Jewelry",
     price: 20000,
     image: "images/jewelry/chuanhui_pendant_20k.jpeg",
     description: "Statement gold-tone round pendant with raised Medusa face detailing and a textured border."
@@ -1747,7 +1748,7 @@
   {
     id: 27,
     name: "Gold Wave Necklace, Bracelet & Earrings Set",
-    category: "jewelry",
+    category: "Jewelry",
     price: null, // Confirm on WhatsApp
     image: "images/jewelry/crest_and_trough_set.jpeg",
     description: "Complete 3-piece gold-tone jewelry set with stone-studded twisted links. Ready for weddings and events."
@@ -1755,7 +1756,7 @@
   {
     id: 28,
     name: "Silver Crystal Drop Earrings",
-    category: "jewelry",
+    category: "Jewelry",
     price: null, // Confirm on WhatsApp
     image: "images/jewelry/diamond_set.jpeg",
     description: "Sparkling silver-tone statement earrings with baguette stones and teardrop crystal dangles."
@@ -1763,7 +1764,7 @@
   {
     id: 29,
     name: "Gold Eagle Pendant Necklace",
-    category: "jewelry",
+    category: "Jewelry",
     price: 40000,
     image: "images/jewelry/eagle_pendant_set_40k.jpeg",
     description: "Bold gold-tone chain with a large, detailed spread-wing eagle pendant. Strong statement piece for casual or traditional wear."
@@ -1771,7 +1772,7 @@
   {
     id: 30,
     name: "Gold Multicolor Stone Jewelry Set",
-    category: "jewelry",
+    category: "Jewelry",
     price: 40000,
     image: "images/jewelry/glod_floral_set_2_40k.jpeg",
     description: "4-piece gold-tone set (necklace, bracelet, earrings, and ring) with green, blue, and pink stone clusters. Great for weddings and events."
@@ -1779,7 +1780,7 @@
   {
     id: 31,
     name: "Gold Clear Stone Jewelry Set",
-    category: "jewelry",
+    category: "Jewelry",
     price: 40000,
     image: "images/jewelry/gold_floral_set_40k.jpeg",
     description: "4-piece gold-tone set (necklace, bracelet, earrings, and ring) with clear sparkling stone clusters. Clean, classic look for special occasions."
@@ -1787,7 +1788,7 @@
   {
     id: 32,
     name: "Gold Heart Necklace & Earrings Set",
-    category: "jewelry",
+    category: "Jewelry",
     price: 35000,
     image: "images/jewelry/heart_shaaped_set_35k.jpeg",
     description: "Glossy gold-tone heart pendant necklace with matching open-heart drop earrings. Simple, bold set for outings."
@@ -1795,7 +1796,7 @@
   {
     id: 33,
     name: "Gold Infinity Necklace & Earrings Set",
-    category: "jewelry",
+    category: "Jewelry",
     price: 35000,
     image: "images/jewelry/infinity_necklace-earirng_set_35k.jpeg",
     description: "Textured gold-tone infinity symbol pendant on a double chain with matching infinity earrings. Easy to wear daily or out."
@@ -1803,7 +1804,7 @@
   {
     id: 34,
     name: "Gold 'Kiss' & Eagle Pendant Necklaces",
-    category: "jewelry",
+    category: "Jewelry",
     price: 55000,
     image: "images/jewelry/kiss_and_eagle pendant_necklace_each_55k.jpeg",
     description: "Bold gold-tone chain necklaces available with either a spread-wing eagle pendant on a link chain or a 'Kiss' pendant on a rope chain. Sold separately."
@@ -1811,7 +1812,7 @@
   {
     id: 35,
     name: "Gold 'Kiss' Pendant Rope Chain",
-    category: "jewelry",
+    category: "Jewelry",
     price: 55000,
     image: "images/jewelry/kiss_pendant_chain_55k.jpeg",
     description: "Long gold-tone rope chain featuring a large glossy 'Kiss' letter pendant with a small red stone accent."
@@ -1819,7 +1820,7 @@
   {
     id: 36,
     name: "Gold Round Pendant & Earrings Set",
-    category: "jewelry",
+    category: "Jewelry",
     price: null, // Confirm on WhatsApp
     image: "images/jewelry/round_pendant_set.jpeg",
     description: "Brushed gold-tone dome pendant necklace with matching beaded-border stud earrings. Clean, classic look for outings and traditional wear."
@@ -1827,7 +1828,7 @@
   {
     id: 37,
     name: "Silver Bamboo-Style Jewelry Set",
-    category: "jewelry",
+    category: "Jewelry",
     price: null, // Confirm on WhatsApp
     image: "images/jewelry/snake_neckpiece_set.jpeg",
     description: "Complete 4-piece polished silver-tone set (necklace, bracelet, hoop earrings, and ring) with sleek curved link detailing."
@@ -1837,7 +1838,7 @@
   {
     id: 38,
     name: "Brown Slip-On Clogs",
-    category: "shoes",
+    category: "Shoes",
     price: 40000,
     image: "images/shoes/brown_crocs_40k.jpeg",
     description: "Lightweight brown slip-on clogs with a soft green cushioned insole, black trim, and an adjustable heel strap for everyday comfort."
@@ -1898,6 +1899,10 @@
       document.getElementById("modalCategory").textContent = product.category;
       document.getElementById("modalTitle").textContent = product.name;
       document.getElementById("modalDesc").textContent = product.description;
+      document.getElementById("modalPrice").textContent = product.price
+      ? `₦${product.price.toLocaleString()}`
+      : "DM for Price & Available Sizes";
+
 
       const modalAddBtn = document.getElementById("modalAddBtn");
       modalAddBtn.onclick = () => {
@@ -1963,7 +1968,7 @@
                 <p class="product-desc">${product.description}</p>
               </div>
               <div class="product-footer">
-                <span class="price-inquiry">DM for Price</span>
+                <span class="price-inquiry">${product.price ? `₦${product.price.toLocaleString()}` : "DM for Price"}</span>
                 <button class="add-btn" onclick="addToCart(${product.id})">+ Add to Bag</button>
               </div>
             </div>
